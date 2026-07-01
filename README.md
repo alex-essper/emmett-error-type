@@ -18,11 +18,11 @@ node repro.js
 Output:
 
 ```
-same class reference?   false
-err.constructor.name:   _IllegalStateError
-err instanceof (ESM) IllegalStateError: false
-err instanceof (CJS) IllegalStateError: true
-EmmettError.isInstanceOf(err, IllegalStateError code): true
+ESM IllegalStateError === CJS IllegalStateError (should be true, is the hazard): false
+err.constructor.name (mangled by a named class expression, unrelated to the hazard): _IllegalStateError
+BROKEN -- err (from CJS build) instanceof IllegalStateError (from ESM import): false
+err instanceof CjsIllegalStateError (works only because both are from the CJS build): true
+FIXED -- EmmettError.isInstanceOf(err, EmmettError.Codes.IllegalStateError): true
 ```
 
 ## Fix
