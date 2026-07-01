@@ -1,0 +1,24 @@
+{
+  "name": "emmett-error-type",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/alex-essper/emmett-error-type#readme",
+  "bugs": {
+    "url": "https://github.com/alex-essper/emmett-error-type/issues"
+  },
+  "license": "ISC",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alex-essper/emmett-error-type.git"
+  },
+  "type": "module",
+  "main": "repro.js",
+  "scripts": {
+    "repro": "node ./repro.js"
+  },
+  "dependencies": {
+    "@event-driven-io/emmett": "0.42.3"
+  }
+}
